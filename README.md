@@ -21,7 +21,8 @@ agent-skills/
 ├── workflow/          工作流与方法论 / Workflow & methodology
 ├── windows-dev/       Windows 开发全生命周期 / Windows dev lifecycle
 ├── frontend-vue/      Vue3 前端实测系列 / Vue3 frontend
-├── audit/             结构与冗余审计 / Auditing
+├── audit/             安全审计与修复 / Security audit & remediation
+├── ai-rag/            RAG 与视频知识库 / RAG & video knowledge base
 ├── content-tools/     内容处理工具 / Content tools
 └── openclaw/          OpenClaw 平台专用 / OpenClaw-specific
 ```
@@ -44,6 +45,8 @@ agent-skills/
 | python-cli-bootstrap-windows | Python CLI 项目开工：venv、ffmpeg pip 路线、GBK 双侧修复、doctor 自检模式。Project bootstrap. |
 | docker-python-productize-windows | Docker 化 Python 项目：用户级安装定位、国内镜像构建、容器边界契约、镜像瘦身。Dockerize & slim. |
 | windows-offline-installer-inno | Inno Setup 离线安装器：嵌入式 Python+PostgreSQL+pgvector、pythonw 托盘、卸载数据保护。Offline installer. |
+| backend-jar-docker-release | 后端 jar 发版部署：构建→部署→产物核验，--force-recreate 陷阱、版本锚定、冒烟判定。JAR release to Docker. |
+| ci-triage | GitHub Actions CI 失败排障：邮件判读故障层、API 限流取证、YAML 本地预验证。CI failure triage. |
 
 ### frontend-vue/ — Vue3 前端实测系列
 
@@ -55,12 +58,22 @@ agent-skills/
 | frontend-vue-i18n | UI 文案迁移 vue-i18n@9：键一致校验、ConfigProvider、反向消费检查。i18n migration. |
 | frontend-ui-debug-cdp | 系统 Chrome+CDP+Playwright UI 实测：布局塌陷诊断、登录态截图、临时凭据还原纪律。Headless UI debugging. |
 
-### audit/ — 结构与冗余审计
+### audit/ — 安全审计与修复
 
 | Skill | 说明 / Description |
 |---|---|
 | package-structure-audit | Java 包结构审计：循环依赖、God Class、迁包解环、控制器拆分、docker/SQL 布局。Package structure audit. |
 | disk-redundancy-audit | 目录冗余分级分析：🔴 可删 / 🟡 用户决策 / 🟢 保留。Disk redundancy audit. |
+| frontend-vuln-scan | 前端漏洞扫描：依赖双轮 audit + 源码模式扫描（加密/XSS/密钥/token/原型污染/postMessage），产出分级清单与前后端联动修复计划。Frontend vulnerability scan. |
+| vuln-fix-dispatch | 审计漏洞清单→修复计划→多 agent worktree 并行修复：批次按文件不相交划分、构建期/运行时注入模型判定、两轮 diff 复核、回退与 rebase 后复核、Burp 复扫口径。Multi-agent vulnerability remediation. |
+| sonar-report-audit | SonarQube 报告 PDF 解析与真实性审计：issue 去重、行号抽查、分支判定、覆盖率假象识别、修复优先级。SAST report audit. |
+
+### ai-rag/ — RAG 与视频知识库
+
+| Skill | 说明 / Description |
+|---|---|
+| python-pgvector-rag | Python+pgvector RAG 知识库：embedding 维度实测、vector 字面量 cast、jieba 中文检索、多模态 chunk 融合、MCP 封装。pgvector RAG. |
+| video-pipeline-ytdlp | yt-dlp+ffmpeg 视频管道：格式回退链、Cookie 引导登录、转写降级链、关键帧采样、任务状态机。Video ingestion pipeline. |
 
 ### content-tools/ — 内容处理工具
 
