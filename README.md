@@ -1,5 +1,7 @@
 # agent-skills
 
+**中文** | [English](./README.en.md)
+
 经过真实项目反复试错沉淀的 AI Agent 技能集（AgentSkills / Claude Code `SKILL.md` 格式）。
 
 Battle-tested agent skills distilled from real Windows development projects. Every skill documents real failure modes — actual error messages, root causes, and working fixes — not generic best-practice advice.
