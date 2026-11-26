@@ -38,6 +38,7 @@ agent-skills/
 | execution-excellence | Four-phase engineering execution discipline: plan → divide → verify → distill. |
 | primary-source-research | Primary-source research delegation: official docs/source only, every claim traceable. |
 | business-system-dev | Seven-stage full-stack feature pipeline: Vue3 + Spring Boot + MyBatis Plus. |
+| interface-as-world | Interface-as-world — studio-grade UI methodology: three-direction gate, screenshot polish loop, anti-AI-slop redlines, plus zero-dependency screenshot/appearance-ledger scripts. |
 
 ### windows-dev/ — Windows Dev Lifecycle
 
