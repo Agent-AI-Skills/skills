@@ -44,7 +44,7 @@ agent-skills/
 | execution-excellence | 工程执行四阶段纪律：规划→分治→验证→沉淀。Engineering execution discipline loop. |
 | primary-source-research | 一手来源调研任务书：只查官方文档/源码，每条主张可溯源。Primary-source research delegation. |
 | business-system-dev | Vue3+Spring Boot+MyBatis Plus 业务功能七阶段开发流水线。Full-stack feature pipeline. |
-| [interface-as-world](https://github.com/Agent-AI-Skills/interface-as-world)（旗舰独立仓） | 界面即世界——设计工作室级 UI 方法论：三方向门、打磨环截图迭代、反 AI 味红线，附零依赖截图/外观账本脚本。Studio-grade UI design methodology. |
+| [interface-as-world](https://github.com/Agent-AI-Skills/interface-as-world)（旗舰独立仓） | 界面即世界——设计工作室级 UI 方法论：三方向门、打磨环截图迭代、分级门禁、反 AI 味红线，附零依赖截图/外观账本脚本。Studio-grade UI design methodology. |
 
 ### windows-dev/ — Windows 开发全生命周期
 
